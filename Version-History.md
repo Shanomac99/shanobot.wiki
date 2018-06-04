@@ -10,6 +10,14 @@ n - Minor Update
 
 a - Alpha Build/Small bug fix
 
+### [Version 0.0.0.2](https://github.com/Shanomac99/shanobot/commit/b675b9fd8c7519594936d1d5b168b4467f6fa869)
+**_6/4/18_** 
+- App.js
+     - Added message filtering and var setup
+     - Added help command to command grab
+- Added help.js to introduce help command 
+- Added embed.js to give a layout for all bot embeds (Makes them uniform and easily modifiable)
+- Modified log.js to prevent var conflicts with app.js
 
 ### [Version 0.0.0.1](https://github.com/Shanomac99/shanobot/commit/e87a286ba4ca2e7b5d8d942bb02741405bf1df36)
 **_6/1/18_**
