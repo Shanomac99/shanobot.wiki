@@ -20,7 +20,7 @@ a - Alpha Build/Small bug fix
     - Fixed const calling
 
 ### [Version 0.0.0.2](https://github.com/Shanomac99/shanobot/commit/b675b9fd8c7519594936d1d5b168b4467f6fa869)
-**_6/15/18_**
+**_6/4/18_**
 - App.js
      - Added message filtering and var setup
      - Added help command to command grab
