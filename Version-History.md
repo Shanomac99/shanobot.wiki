@@ -9,7 +9,7 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
-### [Version 0.0.0.3] (https://github.com/Shanomac99/shanobot/commit/91259e763f5873f5a267a30c051b600df0865ac4)
+### [Version 0.0.0.3](https://github.com/Shanomac99/shanobot/commit/91259e763f5873f5a267a30c051b600df0865ac4)
 - App.js
      - Added "| Crippled" to signal the bot is not a full capacity
 - Help.js
