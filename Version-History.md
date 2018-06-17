@@ -10,7 +10,7 @@ n - Minor Update
 
 a - Alpha Build/Small bug fix
 
-### [Version 0.0.0.4](https://github.com/Shanomac99/shanobot/commit/107f87892922b2351677e92e39cf5a2a4a9dcede)
+### [Version 0.0.0.4](https://github.com/Shanomac99/shanobot/commit/107f87892922b2351677e92e39cf5a2a4a9dcede) 
 **__6/16/18__**
 - Added "commands" folder
 	- Added infocommands.js
