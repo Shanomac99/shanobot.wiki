@@ -11,7 +11,7 @@ n - Minor Update
 a - Alpha Build/Small bug fix
 
 ### [Version 0.0.0.4](https://github.com/Shanomac99/shanobot/commit/107f87892922b2351677e92e39cf5a2a4a9dcede) 
-**__6/16/18__**
+**_6/16/18_**
 - Added "commands" folder
 	- Added infocommands.js
 		- Added "changelog" to link to the github wiki
@@ -22,7 +22,7 @@ a - Alpha Build/Small bug fix
 - Added new Todo
 
 ### [Version 0.0.0.3](https://github.com/Shanomac99/shanobot/commit/91259e763f5873f5a267a30c051b600df0865ac4)
-**__6/15/18__**
+**__6/15/18_**
 - App.js
      - Added "| Crippled" to signal the bot is not a full capacity
 - Help.js
