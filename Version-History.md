@@ -10,6 +10,35 @@ n - Minor Update
 
 a - Alpha Build/Small bug fix
 
+### [Version 0.0.0.6](https://github.com/Shanomac99/shanobot/commit/ade346991b8ea8fd0cd28d1161926bace238b9c9)
+**_6/19/18_**
+
+- Added Purge
+
+- .gitignore
+     - Added file (node)
+- App.js
+     - Added purge command
+     - Added admincommands
+- Config.json
+     - Added new id
+     - Added new "messages" to allow easy customization of messages
+- Help.js
+     - Added =info and =changelog
+     - Added "admincommands"
+- Added Admincommands.js
+     - Added to organize admin commands
+     - Added purge
+- Added Admincheck.js
+     - Added to check for bot perms (admin)
+- Added Numcheck.js
+     - Added to check numbers for certain criteria
+          - Higher levels have higher criteria
+
+### [Version 0.0.0.5](https://github.com/Shanomac99/shanobot/commit/e8799992c4ee08bc8bf5eea8a55fa811c779cce2)
+**_6/19/18_**
+- Critical Log Bug Fix
+
 ### [Version 0.0.0.4](https://github.com/Shanomac99/shanobot/commit/107f87892922b2351677e92e39cf5a2a4a9dcede) 
 **_6/16/18_**
 - Added "commands" folder
