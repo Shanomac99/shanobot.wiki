@@ -9,7 +9,8 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 
 ### General Commands
 
-| Command |         Info         |      Usage     |
-|---------|----------------------|----------------|
-| help    | lists commands       | =help          |
-| info    | gives info on bot    | =info          |
+| Command   |         Info         |      Usage     |
+|-----------|----------------------|----------------|
+| help      | lists commands       | =help          |
+| info      | gives info on bot    | =info          |
+| changelog | gives changelog      | =changelog     |
