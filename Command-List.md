@@ -19,4 +19,4 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 
 | Command   |         Info         |      Usage     |
 |-----------|----------------------|----------------|
-| purge     | purges # of messages | =purge {number}|
+| purge     | deletes # of messages| =purge {number}|
