@@ -14,7 +14,6 @@ a - Alpha Build/Small bug fix
 **_6/19/18_**
 
 - Added Purge
-
 - .gitignore
      - Added file (node)
 - App.js
