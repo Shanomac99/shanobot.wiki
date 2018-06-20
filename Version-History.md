@@ -10,6 +10,28 @@ n - Minor Update
 
 a - Alpha Build/Small bug fix
 
+### [0.0.0.7](https://github.com/Shanomac99/shanobot/commit/48752861ac5e4cca9a4d2accf93462d94f84df28)
+**_6/19/18_**
+- Added bal
+- Added balof
+- Added currency gain for talking
+- App.js
+     - Added currency gain for talking
+     - Added bal command
+- Config.js
+     - Added message for failure to mention a member
+- Help.js
+     - Added =bal
+     - Added =balof
+- Added bal.js
+     - Added to check balance of the user and others
+- Added ssaccess.js
+     - Added to access the currency spreadsheet
+- Added sscheck.js
+     - Added to make sure the data is correct, and to fix it if its not
+- Added talk.js
+     - Added to take in the message and add money if needed
+
 ### [Version 0.0.0.6](https://github.com/Shanomac99/shanobot/commit/ade346991b8ea8fd0cd28d1161926bace238b9c9)
 **_6/19/18_**
 
