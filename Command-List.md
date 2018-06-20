@@ -9,11 +9,13 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 
 ### General Commands
 
-| Command   |         Info         |      Usage     |
-|-----------|----------------------|----------------|
-| help      | lists commands       | =help          |
-| info      | gives info on bot    | =info          |
-| changelog | gives changelog      | =changelog     |
+| Command   |         Info           |      Usage     |
+|-----------|------------------------|----------------|
+| help      | lists commands         | =help          |
+| info      | gives info on bot      | =info          |
+| changelog | gives changelog        | =changelog     |
+| bal       | shows a users bal      | =bal           |
+| balof     | shows another users bal| =balof {user}  |
 
 ### Admin Commands
 
