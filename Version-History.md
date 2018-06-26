@@ -11,7 +11,7 @@ n - Minor Update
 a - Alpha Build/Small bug fix
 ### [0.0.0.8](https://github.com/Shanomac99/shanobot/commit/f40ab9e667035d3329e8e4d96799c0c910ede5dd)
 **_6/26/18_**
-Top Bal Added
+- Top Bal Added
 - App.js
      - Added Top bal and alias
 - Added topbal.js
