@@ -13,10 +13,10 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 |-----------|------------------------|----------------|
 | bal       | shows a users bal      | =bal           |
 | balof     | shows another users bal| =balof {user}  |
+| baltop    | gives top 10 users $$  | =baltop        |
 | changelog | gives changelog        | =changelog     |
 | help      | lists commands         | =help          |
 | info      | gives info on bot      | =info          |
-| baltop    | gives top 10 users $$  | =baltop        |
 
 ### Admin Commands
 
