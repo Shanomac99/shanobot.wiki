@@ -16,7 +16,7 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 | changelog | gives changelog        | =changelog     |
 | help      | lists commands         | =help          |
 | info      | gives info on bot      | =info          |
-
+| baltop    | gives top 10 users $$  | =baltop        |
 
 ### Admin Commands
 
