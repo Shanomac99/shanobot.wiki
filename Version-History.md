@@ -9,6 +9,15 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
+### [0.0.0.8](https://github.com/Shanomac99/shanobot/commit/f40ab9e667035d3329e8e4d96799c0c910ede5dd)
+**_6/26/18_**
+Top Bal Added
+- App.js
+     - Added Top bal and alias
+- Added topbal.js
+      - Added to show top 10 players and their balance
+- memberchange.js
+     - Fixed a file miscall
 
 ### [0.0.0.7](https://github.com/Shanomac99/shanobot/commit/48752861ac5e4cca9a4d2accf93462d94f84df28)
 **_6/19/18_**
