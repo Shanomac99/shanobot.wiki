@@ -9,6 +9,9 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
+### [0.0.0.10](https://github.com/Shanomac99/shanobot/commit/e11024cdd27b0518bd37307bd5962e482df82af9)
+**_06/27/18_**
+- Updated README.md to wiki landing page
 
 ### [0.0.0.9](https://github.com/Shanomac99/shanobot/commit/ff70b58e3223aa7d72410adb4c4b8c814ad76ad7)
 **_06/27/18_**
