@@ -9,8 +9,23 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
+
+### [0.0.0.9](https://github.com/Shanomac99/shanobot/commit/ff70b58e3223aa7d72410adb4c4b8c814ad76ad7)
+**_06/27/18_**
+- Give Added
+- App.js
+      - Added give
+- Config.json
+      - Added 2 entries related to give command
+- Help.js
+      - Added =baltop and =give
+- bal.js
+      - Removed unessary code
+- Added give.js
+      - Added to allow users to give money to eachother
+
 ### [0.0.0.8](https://github.com/Shanomac99/shanobot/commit/f40ab9e667035d3329e8e4d96799c0c910ede5dd)
-**_6/26/18_**
+**_06/26/18_**
 - Top Bal Added
 - App.js
      - Added Top bal and alias
@@ -20,7 +35,7 @@ a - Alpha Build/Small bug fix
      - Fixed a file miscall
 
 ### [0.0.0.7](https://github.com/Shanomac99/shanobot/commit/48752861ac5e4cca9a4d2accf93462d94f84df28)
-**_6/19/18_**
+**_06/19/18_**
 - Added bal
 - Added balof
 - Added currency gain for talking
@@ -42,7 +57,7 @@ a - Alpha Build/Small bug fix
      - Added to take in the message and add money if needed
 
 ### [Version 0.0.0.6](https://github.com/Shanomac99/shanobot/commit/ade346991b8ea8fd0cd28d1161926bace238b9c9)
-**_6/19/18_**
+**_06/19/18_**
 
 - Added Purge
 - .gitignore
@@ -66,11 +81,11 @@ a - Alpha Build/Small bug fix
           - Higher levels have higher criteria
 
 ### [Version 0.0.0.5](https://github.com/Shanomac99/shanobot/commit/e8799992c4ee08bc8bf5eea8a55fa811c779cce2)
-**_6/19/18_**
+**_06/19/18_**
 - Critical Log Bug Fix
 
 ### [Version 0.0.0.4](https://github.com/Shanomac99/shanobot/commit/107f87892922b2351677e92e39cf5a2a4a9dcede) 
-**_6/16/18_**
+**_06/16/18_**
 - Added "commands" folder
 	- Added infocommands.js
 		- Added "changelog" to link to the github wiki
@@ -81,7 +96,7 @@ a - Alpha Build/Small bug fix
 - Added new Todo
 
 ### [Version 0.0.0.3](https://github.com/Shanomac99/shanobot/commit/91259e763f5873f5a267a30c051b600df0865ac4)
-**_6/15/18_**
+**_06/15/18_**
 - App.js
      - Added "| Crippled" to signal the bot is not a full capacity
 - Help.js
@@ -91,7 +106,7 @@ a - Alpha Build/Small bug fix
     - Fixed const calling
 
 ### [Version 0.0.0.2](https://github.com/Shanomac99/shanobot/commit/b675b9fd8c7519594936d1d5b168b4467f6fa869)
-**_6/4/18_**
+**_06/4/18_**
 - App.js
      - Added message filtering and var setup
      - Added help command to command grab
@@ -100,7 +115,7 @@ a - Alpha Build/Small bug fix
 - Modified log.js to prevent var conflicts with app.js
 
 ### [Version 0.0.0.1](https://github.com/Shanomac99/shanobot/commit/e87a286ba4ca2e7b5d8d942bb02741405bf1df36)
-**_6/1/18_**
+**_06/1/18_**
 - Added .gitignore to ignore auth files and node API's
 - Added app.js to allow the program to launch and obtain messages from the discord API
 - Added config.js to allow easy change of specific settings
