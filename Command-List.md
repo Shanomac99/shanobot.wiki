@@ -15,6 +15,7 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 | balof     | shows another users bal| =balof {user}  |
 | baltop    | gives top 10 users $$  | =baltop        |
 | changelog | gives changelog        | =changelog     |
+| give      | give $$ to a user      | =give {user}   |
 | help      | lists commands         | =help          |
 | info      | gives info on bot      | =info          |
 
