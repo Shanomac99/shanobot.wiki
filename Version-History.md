@@ -9,7 +9,19 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
-
+### [0.0.0.12](https://github.com/Shanomac99/shanobot/commit/f92e085c49f9fec55e368e995411980f740d36bf)
+**_06/29/18_**
+- Added =stats and =statsof
+- App.js
+     - Added stats and statsof
+- Config.json
+     - Changed some wording to make the text more 
+- Give.js
+     - Fixed error that wouldnt detect bot mentions correctly
+- Added Stats.js
+     - Added to show win/losses for future gambling
+- Sscheck.js
+     - Added error logging and another condition to add row
 ### [0.0.0.11](https://github.com/Shanomac99/shanobot/commit/c9d6e03c203151ffa40865d95abf67d907aef39e)
 **_06/28/18_**
 - Ecogive added
