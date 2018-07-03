@@ -9,6 +9,16 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
+### [0.0.0.13](https://github.com/Shanomac99/shanobot/commit/54f386ea8df92a11abb876b994f810e18e8829ca)
+**_07/02/18_**
+- Added =gamble
+- App.js
+     - Added gamble
+- Help.js
+     - Added stats, statsof, gamble
+- Added gamble.js
+     - Added to allow users to gamble money
+
 ### [0.0.0.12](https://github.com/Shanomac99/shanobot/commit/f92e085c49f9fec55e368e995411980f740d36bf)
 **_06/29/18_**
 - Added =stats and =statsof
@@ -130,7 +140,7 @@ a - Alpha Build/Small bug fix
     - Fixed const calling
 
 ### [Version 0.0.0.2](https://github.com/Shanomac99/shanobot/commit/b675b9fd8c7519594936d1d5b168b4467f6fa869)
-**_06/4/18_**
+**_06/04/18_**
 - App.js
      - Added message filtering and var setup
      - Added help command to command grab
@@ -139,7 +149,7 @@ a - Alpha Build/Small bug fix
 - Modified log.js to prevent var conflicts with app.js
 
 ### [Version 0.0.0.1](https://github.com/Shanomac99/shanobot/commit/e87a286ba4ca2e7b5d8d942bb02741405bf1df36)
-**_06/1/18_**
+**_06/01/18_**
 - Added .gitignore to ignore auth files and node API's
 - Added app.js to allow the program to launch and obtain messages from the discord API
 - Added config.js to allow easy change of specific settings
