@@ -19,7 +19,10 @@ See more here: Currency(Coming Soon)
 The bot has/will have commands to allow admins to easily moderate the server.
 See more here: Admin Usage(Coming Soon)
 
+### Known Issues
+=baltop is broken
 ## Current Commands
 
 See here: [Commands](https://github.com/Shanomac99/shanobot/wiki/Command-List)
+
 
