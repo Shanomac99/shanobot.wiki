@@ -9,9 +9,8 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
-### [0.0.0.13](https://github.com/Shanomac99/shanobot/commit/ce8c77a141bd170b3666704d6932b28464825e0c)
+### [0.0.0.14](https://github.com/Shanomac99/shanobot/commit/ce8c77a141bd170b3666704d6932b28464825e0c)
 **_02/14/19_**
-0.0.0.14
 - Added index.js
 - Reworked App.js
   - Reduces require calls and complication by moving to another file,
