@@ -9,6 +9,19 @@ m - Major Update
 n - Minor Update
 
 a - Alpha Build/Small bug fix
+
+### [0.0.0.15](https://github.com/Shanomac99/shanobot/commit/9f213b481face2228c1daa55a10e392c5b3a8b28)
+**_02/16/19_**
+- Added Multi-Guild Compatability (WIP)
+     - App.js
+          - Added grab guild object from guild spreadsheet
+          - Added check for blocked channels (supports many channels)
+     - Index.js Added guildcatch and channelblock
+     - ChannelBlock.js Checks if message is in a blocked channel
+     - GuildCatch.js grabs info (see file) from spreadsheet
+- App.js Fixed a bug with admin check
+- Help.js Added =ecogiver
+
 ### [0.0.0.14](https://github.com/Shanomac99/shanobot/commit/ce8c77a141bd170b3666704d6932b28464825e0c)
 **_02/14/19_**
 - Added index.js
