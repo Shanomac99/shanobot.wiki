@@ -23,6 +23,7 @@ Many of these commands have alias which can be seen here: [Aliases](https://gith
 
 ### Admin Commands
 
-| Command   |         Info         |      Usage     |
-|-----------|----------------------|----------------|
-| purge     | deletes # of messages| =purge {number}|
+| Command   |         Info         |            Usage         |
+|-----------|----------------------|--------------------------|
+| purge     | deletes # of messages| =purge {number}          |
+| ecogive   | creates money        | =ecogive {@user} {money} |
